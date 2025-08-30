@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simon Dice</title>
+</head>
+
+<body id="body" class="bg-azulfuerte min-w-[460px] mx-auto">
+  <div class="grid place-items-center h-screen">
+    <div class="absolute flex top-10 inset-x-10 justify-between">
+      <h2 class="text-white lg:text-4xl md:text-3xl text-2xl" id="puntuacion">Puntuación: 0</h2>
+      <h2 class="text-white lg:text-4xl md:text-3xl text-2xl">Record: 0</h2>
+    </div>
+    <div>
+      <h1 id="ronda" class="lg:text-6xl md:text-5xl text-3xl font-bold text-center mb-20 text-white">SIMON DICE</h1>
+      <div class="grid grid-cols-2 lg:gap-10 gap-5" id="btncontainer">
+        <div class="bg-green-600 btn" type="button" value="0" id="verde"></div>
+        <div class="bg-red-600 btn" type="button" value="1" id="rojo"></div>
+        <div class="bg-purple-600 btn6 hidden" type="button" value="4" id="morado"></div>
+        <div class="bg-yellow-400 btn" type="button" value="2" id="amarillo"></div>
+        <div class="bg-blue-600 btn" type="button" value="3" id="azul"></div>
+        <div class="bg-orange-600 btn6 hidden" type="button" value="5" id="naranja"></div>
+        <div class="bg-amber-900 btn9 hidden" type="button" value="6" id="marron"></div>
+        <div class="bg-pink-600 btn9 hidden" type="button" value="7" id="rosado"></div>
+        <div class="bg-teal-600 btn9 hidden" type="button" value="8" id="turquesa"></div>
+      </div>
+      <div class="bg-blue-400 rounded-lg mt-20 p-3 flex justify-center items-center shadow-2xl transition-all duration-100 active:scale-90 active:shadow-inner hover:brightness-110 cursor-pointer lg:text-4xl md:text-3xl text-2xl font-bold text-center text-white" type="button" id="iniciar">Iniciar</div>
+    </div>
+    <div class="absolute flex lg:gap-5 gap-4 bottom-10 right-10">
+      <div class="bg-gray-300 w-[40px] md:w-[60px] lg:w-[80px] h-[40px] md:h-[60px] lg:h-[80px] rounded-2xl scale-125 nivel hover:brightness-125"
+        type="button" value="facil" id="facil"></div>
+      <div class="bg-gray-500 w-[40px] md:w-[60px] lg:w-[80px] h-[40px] md:h-[60px] lg:h-[80px] rounded-2xl nivel hover:brightness-125"
+        type="button" value="medio" id="medio"></div>
+      <div class="bg-gray-700 w-[40px] md:w-[60px] lg:w-[80px] h-[40px] md:h-[60px] lg:h-[80px] rounded-2xl nivel hover:brightness-125"
+        type="button" value="dificil" id="dificil"></div>
+    </div>
+    <div class="absolute flex lg:gap-8 gap-4 bottom-10 left-10">
+      <div
+        class="bg-emerald-500 w-[40px] md:w-[60px] lg:w-[80px] h-[40px] md:h-[60px] lg:h-[80px] rounded-2xl scale-125 dificultad hover:brightness-125"
+        type="button" value="clasico" id="clasico"></div>
+      <div class="bg-red-500 w-[40px] md:w-[60px] lg:w-[80px] h-[40px] md:h-[60px] lg:h-[80px] rounded-2xl dificultad hover:brightness-125"
+        type="button" value="aleatorio" id="aleatorio"></div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
+
+<!-- <h1 id="ronda" class="lg:text-4xl md:text-3xl text-2xl font-bold text-center text-white">Iniciar</h1> -->
